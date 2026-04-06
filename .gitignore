@@ -1,0 +1,61 @@
+# Taskflow monorepo
+# Apps: client/ (Vite + React), server/ (Express — add when created)
+
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Vite (client)
+dist/
+dist-ssr/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing & coverage
+coverage/
+
+# Build outputs (Express / tooling)
+build/
+out/
+
+# Caches
+.cache/
+.turbo/
+.parcel-cache/
+.eslintcache
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / editors
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Express / runtime (typical; adjust when server exists)
+uploads/
+tmp/
+temp/
+
+# Optional local overrides
+*.local
